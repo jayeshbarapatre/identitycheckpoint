@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Identity Checkpoint Sentry adds real-time human approval to critical digital actions before they execute.">
+  <title>Identity Checkpoint | Sentry Action Approval</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=mobile-slider-3">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar" data-elevate>
+      <a class="brand" href="#top" aria-label="Identity Checkpoint home">
+        <span class="brand-logo-wrap" aria-hidden="true">
+          <img class="brand-logo" src="checkpoint-logo.png" alt="">
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#approvals">Approvals</a>
+        <a href="#platform">Platform</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <a class="topbar-cta" href="#contact">Request demo</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <canvas class="hero-field" id="heroField" aria-hidden="true"></canvas>
+        <div class="grain" aria-hidden="true"></div>
+        <div class="hero-side-label" aria-hidden="true">AAA+ SECURITY / HUMAN INTENT</div>
+        <div class="hero-grid content-wrap">
+          <div class="hero-copy reveal">
+            <div class="hero-meta-line">
+              <span>Sentry Services</span>
+              <span>AAA+ Cyber-Security</span>
+            </div>
+            <p class="eyebrow">Patented multi-factor action approval</p>
+            <h1><span>Get</span> approvals now for actions before they continue.</h1>
+            <p class="hero-lede">Real cyber-security is more than firewalls and access control. It fully controls actions inside activities that can have devastating impacts by requiring approval before they continue.</p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button button-primary" href="#contact">Get Approvals Now</a>
+              <a class="button button-secondary" href="#platform">Understand Getting Approvals</a>
+            </div>
+            <div class="trust-row" aria-label="Cyber security pillars">
+              <span>Authentication</span>
+              <span>Authorization</span>
+              <span>Approval</span>
+              <span>Accounting</span>
+            </div>
+          </div>
+
+          <div class="approval-console reveal" id="approval-console" aria-label="Live action approval preview">
+            <div class="console-orbit" aria-hidden="true">
+              <span>Identity</span>
+              <span>Intent</span>
+              <span>Decision</span>
+            </div>
+            <div class="console-top">
+              <div>
+                <span class="status-dot"></span>
+                <span>Live checkpoint</span>
+              </div>
+              <strong>Default: No</strong>
+            </div>
+            <div class="risk-panel">
+              <div class="risk-score" aria-label="Risk score 94">
+                <span>94</span>
+                <small>risk</small>
+              </div>
+              <div>
+                <p class="panel-label">Approval required</p>
+                <h2 id="actionTitle">Tax refund address change</h2>
+                <p id="actionMeta">Use of a taxpayer's SSN to modify the address used for tax refunds.</p>
+              </div>
+            </div>
+            <div class="flow-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="device-approval">
+              <div class="phone-frame">
+                <div class="phone-screen">
+                  <span class="phone-pill"></span>
+                  <p>Sentry request</p>
+                  <h3 id="devicePrompt">Approve this action?</h3>
+                  <div class="approval-buttons">
+                    <span>Approve</span>
+                    <span>Deny</span>
+                  </div>
+                </div>
+              </div>
+              <div class="approval-log">
+                <p class="panel-label">Approval path</p>
+                <ul>
+                  <li><span></span>Identity use selected</li>
+                  <li><span></span>Approver contacted</li>
+                  <li><span></span>Event recorded</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker-strip" aria-label="Identity Checkpoint security model">
+        <div class="ticker-track">
+          <span>Authentication</span>
+          <span>Authorization</span>
+          <span>Approval</span>
+          <span>Accounting</span>
+          <span>Multi-factor approval</span>
+          <span>Default deny</span>
+          <span>Human intent</span>
+          <span>Action-level control</span>
+        </div>
+      </section>
+
+      <section class="metrics-strip" aria-label="Sentry value points">
+        <div class="content-wrap metrics-grid">
+          <div>
+            <strong>Real-time</strong>
+            <span>approval before actions continue</span>
+          </div>
+          <div>
+            <strong>Any action</strong>
+            <span>actions in any industry</span>
+          </div>
+          <div>
+            <strong>Sentry devices</strong>
+            <span>registered approvers decide</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band light-section" id="approvals">
+        <div class="content-wrap split-section">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Overview</p>
+            <h2>Real cyber-security consists of Authentication, Authorization, Approval & Accounting.</h2>
+          </div>
+          <div class="body-copy reveal">
+            <p>Authentication verifies an identity, Authorization gives permissions, Approval makes a decision, and Accounting records events. What is missing from traditional access control is the second positive approval decision before an activity or action proceeds.</p>
+            <p>Sentry is an action approval service that empowers an application to obtain real-time approval from a specified individual or group before initiated actions with possible negative impacts can continue execution.</p>
+          </div>
+        </div>
+        <div class="content-wrap checkpoint-lane reveal" aria-label="Approval checkpoint process">
+          <div><span>01</span><strong>Identity use selected</strong></div>
+          <div><span>02</span><strong>Action approval requested</strong></div>
+          <div><span>03</span><strong>Approver makes a decision</strong></div>
+          <div><span>04</span><strong>Accounting records events</strong></div>
+        </div>
+      </section>
+
+      <section class="section-band approvals-now-section" id="get-approvals">
+        <div class="content-wrap approvals-now-grid">
+          <div class="approvals-now-heading reveal">
+            <p class="eyebrow">Get Approvals Now</p>
+            <h2>Contact any individual with Sentry to obtain approval for any associated action to continue.</h2>
+          </div>
+          <div class="approvals-now-copy reveal">
+            <p>You can contact any individual with Sentry, the personal cyber-security guard, in their lives to obtain approval for any action to continue to which they are associated. There is no limit to the types of actions, in any industry, to be controlled before proceeding.</p>
+            <p>Activities such as common business steps, i.e., use of a taxpayer's SSN to modify the address used for tax refunds, a manager's user id to authorize anything like turning off an electrical grid, or somebody's credit card to make a purchase online for a 85&quot; tv.</p>
+            <p>You can manually get approval here for any actions in any activity to continue or stop it from becoming a problem if you have their related Sentry activated identity and use it. Select the type of identity use below to proceed. Your organization can also easily add this capability directly into its systems.</p>
+          </div>
+          <div class="approval-type-grid reveal" aria-label="Approval identity use options">
+            <article class="approval-type-card">
+              <img src="approval-government-id.png" alt="Get approval for use of a primary government ID">
+            </article>
+            <article class="approval-type-card">
+              <img src="approval-identity-account.png" alt="Get approval for use of an identity or account">
+            </article>
+            <article class="approval-type-card">
+              <img src="approval-user-id.png" alt="Get approval for use of a user ID">
+            </article>
+            <article class="approval-type-card">
+              <img src="approval-credit-debit-card.png" alt="Get approval for use of a credit or debit card">
+            </article>
+            <article class="approval-type-card">
+              <img src="approval-checking-account.png" alt="Get approval for use of a checking account">
+            </article>
+            <article class="approval-type-card">
+              <img src="approval-funds-transfer.png" alt="Get approval for use of an account for funds transfer">
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band dark-section" id="platform">
+        <div class="content-wrap">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Features</p>
+            <h2>Sentry brings approval into the moment before an action truly starts.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <span class="feature-icon shield-icon" aria-hidden="true"></span>
+              <h3>Manage action continuance</h3>
+              <p>Manage the continuance of the initialization of any system action by obtaining approval from the designated individuals' registered devices using Sentry services. If not obtained, the default approval is "No".</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon pulse-icon" aria-hidden="true"></span>
+              <h3>Interactive approval cloud</h3>
+              <p>Sentry's interactive approval cloud service connects with the approver(s) using the Internet to basically ask a question and get approval before specific actions with possible negative impacts truly start.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon ledger-icon" aria-hidden="true"></span>
+              <h3>Protect money and assets</h3>
+              <p>With today's cyber-attacks being responsible for trillions of dollars in cyber-security costs and lost assets annually, Identity Checkpoint's Sentry services will help keep most of our money right where it belongs.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band use-section" id="use-cases">
+        <div class="content-wrap use-grid">
+          <div class="section-heading align-left reveal">
+            <p class="eyebrow">Examples</p>
+            <h2>There is no limit to the types of actions, in any industry, to be controlled before proceeding.</h2>
+          </div>
+          <div class="scenario-list reveal" id="scenarioList">
+            <button class="scenario active" type="button" data-title="Tax refund address change" data-meta="Use of a taxpayer's SSN to modify the address used for tax refunds." data-prompt="Approve this action?">
+              <span>01</span>
+              <strong>Taxpayer SSN used for refunds</strong>
+              <small>Modify the address used for tax refunds only after approval.</small>
+            </button>
+            <button class="scenario" type="button" data-title="Electrical grid command" data-meta="A manager's user id is used to authorize turning off an electrical grid." data-prompt="Approve this command?">
+              <span>02</span>
+              <strong>Manager user id authorization</strong>
+              <small>Control critical actions such as turning off an electrical grid.</small>
+            </button>
+            <button class="scenario" type="button" data-title="85 inch TV purchase" data-meta="Somebody's credit card is being used to make an online purchase." data-prompt="Approve this purchase?">
+              <span>03</span>
+              <strong>Credit card online purchase</strong>
+              <small>Ask for approval before a purchase continues.</small>
+            </button>
+            <button class="scenario" type="button" data-title="Common business step" data-meta="Any common business activity can require approval before continuing." data-prompt="Approve this business step?">
+              <span>04</span>
+              <strong>Any business activity</strong>
+              <small>Your organization can add action approval directly into its systems.</small>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band benefits-section" id="benefits">
+        <div class="content-wrap benefits-grid">
+          <div class="benefits-visual reveal">
+            <div class="phone-stage">
+              <img src="benefits-sentry-phone.png" alt="Sentry approval request on a mobile phone">
+            </div>
+          </div>
+          <div class="benefits-copy reveal">
+            <p class="eyebrow">Benefits</p>
+            <h2>Real-time, lifelong protection beyond traditional AAA cyber-security.</h2>
+            <p>Losing control of IT processes can have immense and long-lasting consequences. The search for effective solutions to manage identity authentication and system access continues to be a challenge, especially in the face of successful cyber-attacks on major organizations. The stress and complexity of dealing with such loss of control are burdens that no individual or entity should bear.</p>
+            <p>Opting for Identity Checkpoint and Sentry provides real-time, lifelong protection that is more than traditional AAA cyber-security has provided. Making this choice ensures control of your systems and can provide a safe and secure environment for your valuable data and digital assets that you can trust.</p>
+            <button class="brochure-card" type="button" data-modal-image="benefits-brochure.png" onclick="window.openImageModal('benefits-brochure.png', 'Sentry creates real AAA plus cyber-security brochure preview')" aria-label="Open Sentry brochure preview">
+              <span>For more details, click the brochure below.</span>
+              <img src="benefits-brochure.png" alt="Sentry creates real AAA plus cyber-security brochure preview">
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band mobile-screens-section" id="mobile-screens">
+        <div class="content-wrap mobile-screens-header reveal">
+          <div>
+            <p class="eyebrow">Sentry mobile approvals</p>
+            <h2>Critical actions reviewed in a modern iPhone approval flow.</h2>
+          </div>
+          <p>Sentry approval prompts can appear for database transfers, service restarts, infrastructure shutdowns, account changes, traffic operations, and manufacturing steps before the action continues.</p>
+        </div>
+
+        <div class="content-wrap mobile-slider reveal" aria-label="Sentry mobile approval screen slider">
+          <button class="slider-button slider-prev" type="button" aria-label="Previous mobile screen">
+            <span aria-hidden="true">‹</span>
+          </button>
+          <div class="mobile-slider-viewport">
+            <div class="mobile-slider-track">
+              <article class="mobile-slide active">
+                <div class="iphone-mockup">
+                  <img src="sentry-screen-database-transfer.png?v=screen-3" alt="Sentry approval for customer database transfer">
+                </div>
+                <h3>Database transfer</h3>
+              </article>
+              <article class="mobile-slide">
+                <div class="iphone-mockup">
+                  <img src="sentry-screen-department-reboot.png?v=screen-3" alt="Sentry approval for department status service reboot">
+                </div>
+                <h3>Service reboot</h3>
+              </article>
+              <article class="mobile-slide">
+                <div class="iphone-mockup">
+                  <img src="sentry-screen-processing-shutdown.png?v=screen-3" alt="Sentry approval for Thorium Thorex processing system shutdown">
+                </div>
+                <h3>System shutdown</h3>
+              </article>
+              <article class="mobile-slide">
+                <div class="iphone-mockup">
+                  <img src="sentry-screen-irs-address.png?v=screen-3" alt="Sentry approval for IRS account address change">
+                </div>
+                <h3>Account change</h3>
+              </article>
+              <article class="mobile-slide">
+                <div class="iphone-mockup">
+                  <img src="sentry-screen-bridge-traffic.png?v=screen-3" alt="Sentry approval for bridge traffic flow operation">
+                </div>
+                <h3>Traffic operation</h3>
+              </article>
+              <article class="mobile-slide">
+                <div class="iphone-mockup">
+                  <img src="sentry-screen-copper-testing.png?v=screen-3" alt="Sentry approval for copper rolling and quality testing system">
+                </div>
+                <h3>Quality testing</h3>
+              </article>
+            </div>
+          </div>
+          <button class="slider-button slider-next" type="button" aria-label="Next mobile screen">
+            <span aria-hidden="true">›</span>
+          </button>
+          <div class="slider-dots" aria-label="Choose mobile screen"></div>
+        </div>
+      </section>
+
+      <section class="section-band contact-section" id="contact">
+        <div class="content-wrap contact-grid">
+          <div class="reveal">
+            <p class="eyebrow">Benefits</p>
+            <h2>Have AAA+ Cyber-Security at all times.</h2>
+            <p>Opting for Identity Checkpoint and Sentry provides real-time, lifelong protection that is more than traditional AAA cyber-security has provided. Control your systems and create a secure environment for valuable data and digital assets.</p>
+          </div>
+          <form class="contact-form reveal" aria-label="Contact form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Jane Smith">
+            </label>
+            <label>
+              <span>Work email</span>
+              <input type="email" name="email" autocomplete="email" placeholder="jane@company.com">
+            </label>
+            <label>
+              <span>Identity use or action</span>
+              <textarea name="message" rows="4" placeholder="Tell us which action approval scenario you want to control."></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Click here to request contact</button>
+            <p class="form-note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="image-modal" id="imageModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button class="modal-close" type="button" aria-label="Close image preview">Close</button>
+      <div class="modal-frame">
+        <img src="" alt="">
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="content-wrap footer-grid">
+        <div class="brand footer-brand">
+          <span class="brand-logo-wrap" aria-hidden="true">
+            <img class="brand-logo" src="checkpoint-logo.png" alt="">
+          </span>
+        </div>
+        <p>© 2026 Identity Checkpoint Sentry Services, Inc. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js?v=mobile-slider-3"></script>
+</body>
+</html>
